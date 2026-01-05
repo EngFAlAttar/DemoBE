@@ -1,3 +1,4 @@
+using DemoBE.Services.BLL;
 using Microsoft.AspNetCore.Mvc;
 
 namespace DemoBE.Controllers
@@ -6,28 +7,20 @@ namespace DemoBE.Controllers
     [Route("[controller]")]
     public class WeatherForecastController : ControllerBase
     {
-        private static readonly string[] Summaries = new[]
+        private readonly WeatherForecastBLL _wfBLL;
+        public WeatherForecastController(WeatherForecastBLL wfBLL, ILogger<WeatherForecastController> logger)
         {
-            "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
-        };
+            _wfBLL = wfBLL;
+        }
 
         private readonly ILogger<WeatherForecastController> _logger;
 
-        public WeatherForecastController(ILogger<WeatherForecastController> logger)
-        {
-            _logger = logger;
-        }
 
         [HttpGet(Name = "GetWeatherForecast")]
         public IEnumerable<WeatherForecast> Get()
         {
-            return Enumerable.Range(1, 5).Select(index => new WeatherForecast
-            {
-                Date = DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-                TemperatureC = Random.Shared.Next(-20, 55),
-                Summary = Summaries[Random.Shared.Next(Summaries.Length)]
-            })
-            .ToArray();
+            IEnumerable<WeatherForecast> summaries = _wfBLL.Get();
+            return summaries.ToArray();
         }
     }
 }

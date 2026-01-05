@@ -453,11 +453,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\falatar\\source\\repos\\DemoBE\\DemoBE\\DemoBE.csproj",
+      "projectUniqueName": "C:\\Users\\falatar\\Desktop\\DemoBE\\DemoBE\\DemoBE.csproj",
       "projectName": "DemoBE",
-      "projectPath": "C:\\Users\\falatar\\source\\repos\\DemoBE\\DemoBE\\DemoBE.csproj",
+      "projectPath": "C:\\Users\\falatar\\Desktop\\DemoBE\\DemoBE\\DemoBE.csproj",
       "packagesPath": "C:\\Users\\falatar\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\falatar\\source\\repos\\DemoBE\\DemoBE\\obj\\",
+      "outputPath": "C:\\Users\\falatar\\Desktop\\DemoBE\\DemoBE\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
